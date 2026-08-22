@@ -1,5 +1,5 @@
 
-   Netlify preview:
+#   Netlify preview:
    
                https://api-recipex0.netlify.app/
 
@@ -7,7 +7,7 @@ A modern recipe search application built with **HTML, CSS, and JavaScript** that
 using a public recipe API. Users can search for meals, view recipe details, ingredients, cooking instructions, and explore
 different food categories through a clean and responsive interface.
 
- 🚀 Features
+ # 🚀 Features
 
 - 🔍 Search recipes by name
 - 🍲 View detailed recipe information
@@ -19,7 +19,7 @@ different food categories through a clean and responsive interface.
 
 
 
- Technologies Used
+ #  Technologies Used
 
 - HTML5
 - CSS3
@@ -32,3 +32,10 @@ different food categories through a clean and responsive interface.
 Visit the live project:
 
 👉 https://api-recipex0.netlify.app/
+
+# Function 
+- Bassic ui
+- Api working
+- Basic functioning
+- Queue long dishes
+- DashBoards 
